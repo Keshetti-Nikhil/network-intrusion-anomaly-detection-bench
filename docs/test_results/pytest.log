@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/network-intrusion-anomaly-detection-bench/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/network-intrusion-anomaly-detection-bench
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 18 items
+
+tests/test_data.py::test_shapes PASSED                                   [  5%]
+tests/test_data.py::test_determinism PASSED                              [ 11%]
+tests/test_data.py::test_attack_fraction PASSED                          [ 16%]
+tests/test_data.py::test_all_families_present PASSED                     [ 22%]
+tests/test_data.py::test_beacon_is_minority_of_attacks PASSED            [ 27%]
+tests/test_data.py::test_dos_is_higher_rate_than_benign PASSED           [ 33%]
+tests/test_detectors.py::test_unsupervised_score_shapes PASSED           [ 38%]
+tests/test_detectors.py::test_loud_attacks_score_above_benign PASSED     [ 44%]
+tests/test_detectors.py::test_stealth_is_near_benign_for_unsupervised PASSED [ 50%]
+tests/test_detectors.py::test_supervised_zero_day_gap PASSED             [ 55%]
+tests/test_detectors.py::test_mahalanobis_beats_supervised_auroc PASSED  [ 61%]
+tests/test_metrics.py::test_auroc_perfect_and_random PASSED              [ 66%]
+tests/test_metrics.py::test_auprc_perfect PASSED                         [ 72%]
+tests/test_metrics.py::test_auprc_bounds PASSED                          [ 77%]
+tests/test_metrics.py::test_precision_at_budget_all_attacks_on_top PASSED [ 83%]
+tests/test_metrics.py::test_recall_family_counts_within_budget PASSED    [ 88%]
+tests/test_runner.py::test_run_writes_summary_and_figures PASSED         [ 94%]
+tests/test_runner.py::test_everyone_catches_loud_nobody_catches_stealth PASSED [100%]
+
+============================== 18 passed in 3.78s ==============================

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: network-intrusion-anomaly-detection-bench
+message: "An anomaly-detection benchmark on 1.4M network flows comparing Mahalanobis, HBOS, PCA reconstruction, and a supervised baseline."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-05-06"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/network-intrusion-anomaly-detection-bench"
